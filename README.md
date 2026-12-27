@@ -15,3 +15,9 @@ The two shots share their camera, timing, models and soundtrack. The new pipelin
 ## First Light V3
 
 [Watch Encore](roblox/atlas/encore/First-Light-Encore.mp4) · [Compare V2 and V3](roblox/atlas/encore/Encore-Compare.mp4) · [24 upgraded characters](roblox/atlas/encore/Atlas.png) · [Cast ZIP](roblox/atlas/encore/Encore-Cast.zip) · [Source and rebuild instructions](roblox/atlas/encore/)
+
+## Overtime • Kestrel vs Helix
+
+[Watch the 20-second fight](roblox/lab/overtime/Overtime.mp4) · [Editable scene](roblox/lab/overtime/) · [Shot list](roblox/lab/overtime/SHOTS.md) · [Colab workflow](roblox/rules/COLAB.md) · [Fight and sound guide](roblox/rules/FIGHTS.md)
+
+![Overtime frame sequence](roblox/lab/overtime/proof.jpg)
