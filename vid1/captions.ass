@@ -1,0 +1,23 @@
+[Script Info]
+ScriptType: v4.00+
+PlayResX: 720
+PlayResY: 1280
+WrapStyle: 2
+ScaledBorderAndShadow: yes
+[V4+ Styles]
+Format: Name, Fontname, Fontsize, PrimaryColour, SecondaryColour, OutlineColour, BackColour, Bold, Italic, Underline, StrikeOut, ScaleX, ScaleY, Spacing, Angle, BorderStyle, Outline, Shadow, Alignment, MarginL, MarginR, MarginV, Encoding
+Style: Main,Noto Sans Devanagari,52,&H00FFFFFF,&H00FFFFFF,&H00110A0B,&H99000000,-1,0,0,0,100,100,0,0,1,2.8,3,2,15,15,204,1
+[Events]
+Format: Layer, Start, End, Style, Name, MarginL, MarginR, MarginV, Effect, Text
+Dialogue: 0,0:00:00.00,0:00:05.00,Main,,0,0,0,,कालियागाँव में अमावस्या की रात...\N{\1c&H42F5E8&}ख़ाली थाली{\1c&HFFFFFF&} रखना मना नहीं है।
+Dialogue: 0,0:00:05.00,0:00:11.00,Main,,0,0,0,,मना है... उसका\N{\1c&H42F5E8&}साफ़ होकर वापस आना।{\1c&HFFFFFF&}
+Dialogue: 0,0:00:11.00,0:00:14.50,Main,,0,0,0,,बेटा... आज रात\N{\1c&H42F5E8&}दीया बुझाना मत।{\1c&HFFFFFF&}
+Dialogue: 0,0:00:15.00,0:00:20.00,Main,,0,0,0,,वो इंसानों जैसा बोल सकते हैं...\Nपर {\1c&H42F5E8&}दीये से डरती हैं।{\1c&HFFFFFF&}
+Dialogue: 0,0:00:20.00,0:00:24.00,Main,,0,0,0,,कौन... {\1c&H42F5E8&}कौन है वहाँ?{\1c&HFFFFFF&}
+Dialogue: 0,0:00:27.00,0:00:30.00,Main,,0,0,0,,और फिर... उसकी पलकें\N{\1c&H42F5E8&}झपकना बंद{\1c&HFFFFFF&} हो गईं।
+Dialogue: 0,0:00:30.00,0:00:35.00,Main,,0,0,0,,{\1c&H42F5E8&}भागो!{\1c&HFFFFFF&} बाकी\N{\1c&H42F5E8&}पहले ही पीछे{\1c&HFFFFFF&} होते हैं!
+Dialogue: 0,0:00:35.00,0:00:40.00,Main,,0,0,0,,बस मंदिर की देहरी...\Nबस {\1c&H42F5E8&}एक घंटी!{\1c&HFFFFFF&}
+Dialogue: 0,0:00:40.00,0:00:44.50,Main,,0,0,0,,उसने आख़िरी ताक़त से\N{\1c&H42F5E8&}घंटा बजा दिया!{\1c&HFFFFFF&}
+Dialogue: 0,0:00:45.00,0:00:50.00,Main,,0,0,0,,वो बच गया था... अंदर\N{\1c&H42F5E8&}वो लोग नहीं आ सकते।{\1c&HFFFFFF&}
+Dialogue: 0,0:00:50.00,0:00:54.00,Main,,0,0,0,,तभी उसकी नज़र...\N{\1c&H42F5E8&}दादी के हाथों{\1c&HFFFFFF&} पर पड़ी।
+Dialogue: 0,0:00:56.00,0:00:59.50,Main,,0,0,0,,बेटा... अंदर तो\N{\1c&H42F5E8&}मैंने ही बुलाया था।{\1c&HFFFFFF&}

@@ -1,0 +1,16 @@
+node_modules
+__pycache__/
+.venv/
+env/
+.env*
+*.log
+*.onnx
+*.zip
+*.tar.gz
+vid1/*.mp4
+vid1/stock*
+vid1/v*-*.wav
+vid1/log
+roblox/kit/
+roblox/atlas/frames/
+roblox/atlas/review/
