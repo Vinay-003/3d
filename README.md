@@ -3,3 +3,11 @@
 Start with [Atlas](roblox/atlas/README.md), a reusable block character library, and [First Light](roblox/atlas/First-Light.mp4), the original short. See [direction rules](roblox/AGENTS.md), [ARC LAB](roblox/rules/ARC_LAB_STYLE_BIBLE.md) and [voxel templates](roblox/voxel-song-video/). Earlier experiments include the orrery and vid1 source.
 
 The downloaded Drive originals, local voice models, virtual environments, archives, temporary renders and earlier vid1 video exports are local only.
+
+## First Light comparison
+
+[Side by side](roblox/atlas/First-Light-Compare.mp4) · [1080p HyperFrames render](roblox/atlas/First-Light-1080p.mp4) · [720p original](roblox/atlas/First-Light.mp4)
+
+![Matched comparison](roblox/atlas/Compare.jpg)
+
+The two shots share their camera, timing, models and soundtrack. The new pipeline uses ten GPU samples per frame, real shadows, N8AO and the reference template's finishing passes. See the [build notes](roblox/atlas/README.md#first-light--hyperframes-edition) and [Sculta reactor prototype](roblox/atlas/props/reactor.png).
