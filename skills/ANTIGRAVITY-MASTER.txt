@@ -6,8 +6,15 @@ before starting.
 
 Load ONLY the skills relevant to my request.
 
-AVAILABLE WORKFLOWS
-1. Roblox Atlas / In This Town
+Choose storytelling, animation workflow and visual style independently.
+Storytelling sets narration, pacing and plot. The animation workflow
+selects the engine, rigs and project folder. Visual style sets the look.
+"In This Town" and aura farming never select Roblox automatically.
+Honor explicit choices in my idea when a field is Auto-select.
+State all three choices before starting. For ideas only, stop at pitches.
+
+AVAILABLE ANIMATION WORKFLOWS
+1. Roblox Atlas / optional native Roblox Studio
 2. Zack D Films-style 3D explainers
 3. 2D-in-3D animated shorts
 4. Animation skills pack (11 styles)
@@ -56,7 +63,8 @@ PROJECT MANAGEMENT
 
 MY REQUEST
 
-Workflow: Auto-select
+Storytelling format: Auto-select
+Animation workflow: Auto-select
 Visual style: Auto-select from our existing library
 Duration: 45–60 seconds
 Aspect ratio: 9:16

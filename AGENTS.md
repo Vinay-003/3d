@@ -6,7 +6,9 @@ For fights, read [Fight animation and sound](roblox/rules/FIGHTS.md) before bloc
 
 For video work, start with [the shared video skill](skills/SKILL.md). Use the existing checkout and load only the chosen format. Do not install global copies when changing agents.
 
-For aura farming, power reveals or platform music, follow [aura reels and native audio](roblox/rules/AURA.md). Reuse installed dependencies and Atlas characters. The [starter prompt](skills/START.txt) works from this repository root.
+Resolve storytelling format, animation workflow and visual style independently using [the routing rules](skills/SKILL.md). “In This Town” sets the story structure. Aura farming sets reveal and audio direction. Neither selects Roblox rigs. For a generic 3D town story with no explicit engine, default to Cinematic 3D / 3D Animator Lite. Honor explicit Atlas or Studio requests.
+
+For aura farming, power reveals or platform music, follow [aura reels and native audio](roblox/rules/AURA.md). Reuse installed dependencies and assets compatible with the selected workflow. The [starter prompt](skills/START.txt) works from this repository root.
 
 For normal cinematic 3D and 3D Animator Lite use [workflow 5](skills/cinematic-3d/SKILL.md). Keep projects under films/cinematic-3d/. Reuse Atlas characters only when requested for this workflow.
 

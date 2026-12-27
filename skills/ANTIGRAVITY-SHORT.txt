@@ -11,8 +11,13 @@ and Manim wherever beneficial.
 Use subagents when available. Keep everything editable.
 Preview, render, verify and deliver the finished video.
 
-Workflow: Cinematic 3D / 3D Animator Lite
-Visual style: 529
+Choose each field independently. "In This Town" sets narration
+and pacing only. Keep the selected rigs and engine when applying
+a visual style. State all three choices before starting.
+
+Storytelling format: In This Town
+Animation workflow: Cinematic 3D / 3D Animator Lite
+Visual style: Stylized cinematic 3D, non-blocky
 Duration: 60 seconds
 Resolution: 1080x1920
 Music: Aura Eyes Remastered from audio folder

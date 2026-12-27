@@ -3,6 +3,16 @@
 Copy the [starter prompt](START.txt) into any agent with this checkout open and append your idea.
 For Antigravity, copy the [master prompt](ANTIGRAVITY-MASTER.txt) for automatic workflow selection or the [short prompt](ANTIGRAVITY-SHORT.txt) for a customizable cinematic brief.
 
+### Mix story and visuals
+
+| Storytelling format | Animation workflow | Visual style |
+|---|---|---|
+| In This Town | Cinematic 3D / 3D Animator Lite | Stylized, non-blocky fantasy |
+| In This Town | Roblox Atlas | Blocky fantasy |
+| In This Town | Cinematic 3D / 3D Animator Lite | 529 kinetic anime |
+
+Change any column independently. The short prompt starts with the first row. The master prompt lets the agent choose each field from your idea.
+
 ## One checkout, many agents
 
 Use a file-capable agent with shell access. No global skills registration is needed. From the repository root run `skills/run list` for paths or `skills/run check` for a local smoke test. A new chat in this checkout reuses the installed dependencies. On a fresh Linux checkout run `skills/run setup` once. Tested with Python 3.14, Node 24, npm, curl, FFmpeg and ffprobe. Setup downloads packages and GSAP. Python dependencies and temporary output stay in skills/.runtime, Node dependencies stay beside the corresponding packages. The runner sets REMOTION_TMP and TMPDIR for its children. Allow several GB of free space. Account logins, Chrome, Colab CLI and optional Studio are machine dependencies. Credentials and installed packages stay outside version control.

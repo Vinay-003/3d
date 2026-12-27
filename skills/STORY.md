@@ -1,6 +1,6 @@
-# Block story recipe
+# In This Town storytelling
 
-Pick the look before building. Use Atlas for original recurring characters, expressive poses and fights. For a true in-game R6 look use the optional Studio path below.
+Apply the following narrative beats across workflows. Keep the selected visual style and cast. For Cinematic 3D, skip the Atlas and Studio sections and use the cinematic rigs.
 
 1. State one surprising rule, demonstrate it with a small consequence, then show its biggest cost. Give one recurring character an exception. Plant a recognizable object. Let a failed attempt reveal the rule's loophole and pay off the object in the last shot.
 2. Keep the cast and places small. Store cast IDs, palette, prop owner, room anchors and result of each scene in the episode folder. Use player-height establishing shots, inserts for proof, and reaction closeups. Keep the skyline and travel direction consistent.

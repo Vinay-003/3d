@@ -4,7 +4,7 @@ Apply the story direction to aura farming and power reveals. Apply the audio wor
 
 ## Story and acting
 
-Use the existing Atlas cast and [story recipe](../../skills/STORY.md) for original “In This Town” stories. Pick a fresh rule, a quiet protagonist and one object that changes meaning at the reveal. Show the audience how power is measured, let a rival set the standard, then make the hero look outclassed. Plant one clue. Pause before a small deliberate gesture. Show power through everyone else's reaction. End on a strong image or one short line. Avoid explaining the twist after it lands.
+Use the selected workflow’s cast and [story recipe](../../skills/STORY.md) for original “In This Town” stories. Pick a fresh rule, a quiet protagonist and one object that changes meaning at the reveal. Show the audience how power is measured, let a rival set the standard, then make the hero look outclassed. Plant one clue. Pause before a small deliberate gesture. Show power through everyone else's reaction. End on a strong image or one short line. Avoid explaining the twist after it lands.
 
 For example, in The Weakest Summoner the prize summons tower over a wooden chair. The class laughs. The hero sits. Dragons fold their wings, giants kneel, and the instructor whispers “Your Majesty.” Vary the premise and reveal between episodes.
 
