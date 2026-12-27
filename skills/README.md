@@ -1,8 +1,6 @@
 # Shared video workspace
 
-Paste this in a new chat with the repository open.
-
-> Read AGENTS.md and skills/SKILL.md. Use the existing local tools, load only the relevant format, and follow our Colab rules. My brief is …
+Copy the [starter prompt](START.txt) into any agent with this checkout open and append your idea.
 
 ## One checkout, many agents
 
@@ -34,6 +32,6 @@ Run `skills/run check` and `skills/run tokens`. Atlas builds Kavi, Lumen, Rook a
 | One prepared call | 5 | 5 |
 | Four prepared calls counted separately | 20 | 20 |
 
-The two wrappers have the same call spelling. Atlas reuses fully designed characters. R6 creates one plain design with different names. Neither measurement covers creating new artwork. Loading the entire Atlas generator takes 42,368 tokens versus 4,185 for the Town guide plus its character reference, very different scopes. Avoid both when calling a prepared helper. The router takes 276 tokens compared with 31,747 for reading every upstream skill. Actual plan usage depends on model, history, caching, output and tool responses. For a live comparison use fresh sessions with the same model and brief, log uncached input and output separately and compare equal-quality approved frames.
+The two wrappers have the same call spelling. Atlas reuses fully designed characters. R6 creates one plain design with different names. Neither measurement covers creating new artwork. Loading the entire Atlas generator takes 42,368 tokens versus 4,185 for the Town guide plus its character reference, very different scopes. Avoid both when calling a prepared helper. Run `skills/run tokens` for the current router size and compare it with 31,747 for reading every upstream skill. Actual plan usage depends on model, history, caching, output and tool responses. For a live comparison use fresh sessions with the same model and brief, log uncached input and output separately and compare equal-quality approved frames.
 
 The illustrated template’s audio/mix.py expects an omitted example music module. Use the project audio workflow or supply an original score module before using that example mixer.

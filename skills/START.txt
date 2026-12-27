@@ -1,0 +1,8 @@
+Read AGENTS.md and skills/SKILL.md.
+
+Use our existing video production system and reusable
+characters. Load only the skills relevant to my request.
+Follow our animation, storytelling, sound design and
+Colab rendering rules. Reuse installed dependencies.
+
+My video idea is:

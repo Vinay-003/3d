@@ -11,3 +11,4 @@ When planning or editing a reel here, consult rules/ARC_LAB_STYLE_BIBLE.md for c
 
 - Use [Colab GPU rendering](rules/COLAB.md) for production. Keep the laptop available for editing, previews and audio.
 - For combat, follow [fight animation and sound](rules/FIGHTS.md). Write the attack and counter sequence before animating, then check the performance in motion with and without audio.
+- For aura stories or platform music, read [aura reels and native audio](rules/AURA.md) before planning shots or mixing.

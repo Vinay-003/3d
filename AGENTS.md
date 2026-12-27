@@ -5,3 +5,5 @@ Use Colab for GPU rendering across this repository by default, including final r
 For fights, read [Fight animation and sound](roblox/rules/FIGHTS.md) before blocking. For reels, follow [reel direction](roblox/AGENTS.md). Follow explicit user instructions for each project.
 
 For video work, start with [the shared video skill](skills/SKILL.md). Use the existing checkout and load only the chosen format. Do not install global copies when changing agents.
+
+For aura farming, power reveals or platform music, follow [aura reels and native audio](roblox/rules/AURA.md). Reuse installed dependencies and Atlas characters. The [starter prompt](skills/START.txt) works from this repository root.
