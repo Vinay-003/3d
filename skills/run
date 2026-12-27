@@ -21,10 +21,11 @@ case "${1:-check}" in
    curl -fsSL https://cdnjs.cloudflare.com/ajax/libs/gsap/3.12.5/gsap.min.js -o "$kit/vendor/gsap.min.js"
   fi
   "$py" check.py ;;
+ cinematic) bash cinematic-3d/setup.sh ;;
  check) "$py" check.py ;;
- list) find vendor -name node_modules -prune -o -name SKILL.md -print | sort ;;
+ list) find cinematic-3d vendor -name node_modules -prune -o -name SKILL.md -print | sort ;;
  preview) "$py" check.py && node preview.mjs ;;
  tokens) "$py" tokens.py ;;
  python) shift; exec "$py" "$@" ;;
- *) echo 'Use setup, check, list, preview, tokens or python' >&2; exit 2;;
+ *) echo 'Use setup, cinematic, check, list, preview, tokens or python' >&2; exit 2;;
 esac

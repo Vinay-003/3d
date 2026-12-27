@@ -35,3 +35,15 @@ Run `skills/run check` and `skills/run tokens`. Atlas builds Kavi, Lumen, Rook a
 The two wrappers have the same call spelling. Atlas reuses fully designed characters. R6 creates one plain design with different names. Neither measurement covers creating new artwork. Loading the entire Atlas generator takes 42,368 tokens versus 4,185 for the Town guide plus its character reference, very different scopes. Avoid both when calling a prepared helper. Run `skills/run tokens` for the current router size and compare it with 31,747 for reading every upstream skill. Actual plan usage depends on model, history, caching, output and tool responses. For a live comparison use fresh sessions with the same model and brief, log uncached input and output separately and compare equal-quality approved frames.
 
 The illustrated template’s audio/mix.py expects an omitted example music module. Use the project audio workflow or supply an original score module before using that example mixer.
+
+## Five production workflows
+
+| Brief | Entry |
+|---|---|
+| 1. Atlas and native block stories | [Story guide](STORY.md) |
+| 2. Hosted explainer | [Zack director](vendor/zack-style-ai-video/SKILL.md) |
+| 3. Illustrated 2D-in-3D | [Cartoon short](vendor/antigravity-animated-shorts/SKILL.md) |
+| 4. Animation and editing pack | [23 entries](vendor/antigravity-animation-skills/skills/) |
+| 5. Normal cinematic 3D | [3D Animator Lite integration](cinematic-3d/SKILL.md) |
+
+The original four sources retain their paths. The fifth uses a private local installation under skills/cinematic-3d/local. Run `skills/run cinematic` once on a fresh checkout after shared setup. The four-source checks and token benchmark remain scoped to vendor/. Use the same starter prompt and specify “cinematic 3D” for the fifth workflow.
