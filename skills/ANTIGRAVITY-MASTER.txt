@@ -1,0 +1,67 @@
+Read AGENTS.md and skills/SKILL.md first.
+
+Use our existing video production system. Explore the
+repository structure and understand the available workflows
+before starting.
+
+Load ONLY the skills relevant to my request.
+
+AVAILABLE WORKFLOWS
+1. Roblox Atlas / In This Town
+2. Zack D Films-style 3D explainers
+3. 2D-in-3D animated shorts
+4. Animation skills pack (11 styles)
+5. Cinematic 3D / 3D Animator Lite
+6. Native C++ animation studies
+
+ADDITIONAL CAPABILITIES
+- C++ 3D Styles library with 630 visual styles
+- PixelFX for procedural visual effects
+- Librosa for music and beat synchronization
+- React Three Rapier for physics simulations
+- Manim for mathematical animations and diagrams
+- HyperFrames and existing rendering tools
+
+PRODUCTION RULES
+- Reuse installed dependencies, characters, rigs and assets.
+- Keep everything code-generated and editable.
+- Follow existing storytelling and animation rules.
+- Follow FIGHTS.md for combat choreography.
+- Follow AURA.md for aura farming and music synchronization.
+- Use the existing audio folder when relevant.
+- Maintain consistent music intensity throughout aura edits.
+- Prioritize expressive faces, detailed body movements,
+  cinematic lighting and camera choreography.
+- Use physics and visual effects where they improve the scene.
+- Use subagents for independent tasks when available.
+- Avoid unnecessary installations and token consumption.
+
+RENDERING
+- Use the existing authenticated Colab CLI for production
+  rendering. Follow roblox/rules/COLAB.md.
+- Use local hardware only for lightweight previews,
+  editing, audio mixing and verification.
+- Default to 1080x1920, 30 FPS for reels.
+- Check representative frames before full rendering.
+- Verify final video, audio, synchronization and duration.
+- Download completed renders and terminate your Colab session.
+
+PROJECT MANAGEMENT
+- Keep each video in its own project folder.
+- Preserve existing projects and approved renders.
+- Save reusable techniques and editable source files.
+- Do not push to GitHub unless requested.
+- Work autonomously and complete the entire task.
+- Report any actual limitations honestly.
+
+MY REQUEST
+
+Workflow: Auto-select
+Visual style: Auto-select from our existing library
+Duration: 45–60 seconds
+Aspect ratio: 9:16
+Music: Auto-select from available authorized audio
+Language: English
+
+My video idea is:
+[WRITE YOUR IDEA HERE]

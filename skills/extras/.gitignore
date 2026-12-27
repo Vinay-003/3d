@@ -1,0 +1,5 @@
+/.venv/
+/pixelfx/
+/manim/
+/node_modules/
+/.test/

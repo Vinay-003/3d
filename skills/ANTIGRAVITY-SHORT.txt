@@ -1,0 +1,21 @@
+Read AGENTS.md and skills/SKILL.md.
+
+Use our existing video production system.
+Load only relevant skills and reuse installed dependencies.
+Follow all existing animation, storytelling, fight,
+sound design, music synchronization and Colab rules.
+
+Use the 630-style library, PixelFX, Librosa, Rapier
+and Manim wherever beneficial.
+
+Use subagents when available. Keep everything editable.
+Preview, render, verify and deliver the finished video.
+
+Workflow: Cinematic 3D / 3D Animator Lite
+Visual style: 529
+Duration: 60 seconds
+Resolution: 1080x1920
+Music: Aura Eyes Remastered from audio folder
+
+My video idea is:
+[WRITE YOUR IDEA HERE]

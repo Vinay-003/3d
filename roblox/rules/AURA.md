@@ -21,3 +21,13 @@ The preferred platform track for aura edits is “aura eyes remastered” by BRU
 2. Deliver a cue note with the reveal time and frame, intended action, and whether music sync was measured. For native publishing, select the official track independently in each app and align the drop to the cue if available. Preview the allowed excerpt, speech balance and timing in each app. Never assume that audio exported from one platform is cleared for another.
 3. For sponsored work, ads or a self-contained scored version, use an original or appropriately licensed soundtrack with suitable rights. Preserve the clean master. Do not publish unless requested.
 4. Verify the final MP4 decodes, check duration, dimensions, frame rate, audio and caption sync, and release the job's Colab runtime. Save the cast, shot list, cue note and review status with the episode.
+
+## Music at reveal checkpoints
+
+Start the supplied song during each reveal, on the first visible impact before the pose. Let the final reveal play through all reactions and dialogue to the last frame without an early fade. Repeat the same excerpt at equal strength each time. Start from a silent music track, let each earlier cue finish its full rhythmic phrase across the pose and reactions. Keep narration and sound effects between cues. Verify silence on the music track outside those windows and compare cue levels before mixing. Preserve a clean master.
+
+See [the cinematic Summoner mix](../../films/cinematic-3d/summoner/AURA.md) for settings and editable code.
+
+### Hold the pose after the reveal
+
+Give each featured character 2–3 seconds without narration or captions after the reveal. Let the character settle into a confident pose while the camera moves and bystanders react. Add time when needed and retime later dialogue, captions and effects together. For nonfinal cues, choose the music exit by listening for the end of a rhythmic phrase. Ease out before the next attack and allow a short decay. Keep the same music strength at all checkpoints. Audition each return to speech and lower competing effects first.

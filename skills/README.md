@@ -1,6 +1,7 @@
 # Shared video workspace
 
 Copy the [starter prompt](START.txt) into any agent with this checkout open and append your idea.
+For Antigravity, copy the [master prompt](ANTIGRAVITY-MASTER.txt) for automatic workflow selection or the [short prompt](ANTIGRAVITY-SHORT.txt) for a customizable cinematic brief.
 
 ## One checkout, many agents
 

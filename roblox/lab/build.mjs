@@ -1,0 +1,10 @@
+import {readFileSync,writeFileSync,mkdirSync} from 'node:fs'
+const read=f=>readFileSync(f,'utf8')
+mkdirSync('hf',{recursive:true})
+const duel=read('../atlas/duel/hf/app.js')
+const pre=duel.slice(0,duel.indexOf(' function fighter(actor,s)'))
+const post=duel.slice(duel.indexOf('const acc=new THREE.WebGLRenderTarget')).replace('[415,363,318,264,216,165,132,81,42,0]','[80,56,46,0]').replace('Math.min(449','Math.min(119')
+if(!pre.includes("const A=make")||!post.includes('function draw'))throw Error('Rebuild duel composition')
+writeFileSync('hf/app.js',[read('adapters/poses.js'),read('adapters/ripple.js'),pre,read('kick.js'),post].join('\n'))
+writeFileSync('hf/index.html',read('../atlas/duel/hf/index.html').replaceAll('15','4').replace('Storm Circuit','Kick lab'))
+writeFileSync('hf/vox.js',read('../atlas/duel/hf/vox.js'))

@@ -1,5 +1,6 @@
 #!/usr/bin/env bash
 set -euo pipefail
+invocation_dir="$PWD"
 cd "$(dirname "$0")"
 kit=vendor/antigravity-animation-skills/kit
 bridge=vendor/antigravity-animated-shorts
@@ -22,10 +23,12 @@ case "${1:-check}" in
   fi
   "$py" check.py ;;
  cinematic) bash cinematic-3d/setup.sh ;;
+ extras) bash extras/setup.sh ;;
  check) "$py" check.py ;;
- list) find cinematic-3d vendor -name node_modules -prune -o -name SKILL.md -print | sort ;;
+ style) shift; bridge="$PWD/cpp-styles/style.py"; cd "$invocation_dir"; exec python3 "$bridge" "$@" ;;
+ list) echo extras/SKILL.md; find cpp-styles cinematic-3d vendor -name .cache -prune -o -name node_modules -prune -o -name SKILL.md -print | sort ;;
  preview) "$py" check.py && node preview.mjs ;;
  tokens) "$py" tokens.py ;;
  python) shift; exec "$py" "$@" ;;
- *) echo 'Use setup, cinematic, check, list, preview, tokens or python' >&2; exit 2;;
+ *) echo 'Use setup, extras, cinematic, style, check, list, preview, tokens or python' >&2; exit 2;;
 esac
