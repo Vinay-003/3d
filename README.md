@@ -11,3 +11,7 @@ The downloaded Drive originals, local voice models, virtual environments, archiv
 ![Matched comparison](roblox/atlas/Compare.jpg)
 
 The two shots share their camera, timing, models and soundtrack. The new pipeline uses ten GPU samples per frame, real shadows, N8AO and the reference template's finishing passes. See the [build notes](roblox/atlas/README.md#first-light--hyperframes-edition) and [Sculta reactor prototype](roblox/atlas/props/reactor.png).
+
+## First Light V3
+
+[Watch Encore](roblox/atlas/encore/First-Light-Encore.mp4) · [Compare V2 and V3](roblox/atlas/encore/Encore-Compare.mp4) · [24 upgraded characters](roblox/atlas/encore/Atlas.png) · [Cast ZIP](roblox/atlas/encore/Encore-Cast.zip) · [Source and rebuild instructions](roblox/atlas/encore/)

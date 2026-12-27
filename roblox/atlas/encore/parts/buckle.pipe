@@ -1,0 +1,1 @@
+part = box(.512,.352,.09) | bevel(vertical,.076,4) | cut(box(.369,.229,.19) | bevel(vertical,.035,3)) | add(box(.053,.292,.064))

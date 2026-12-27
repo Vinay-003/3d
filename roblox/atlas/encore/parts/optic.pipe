@@ -1,0 +1,1 @@
+part = pipe(.343,.252,.122) | cut(cyl(.017,.22),at=[(.298*cos(i*pi/4),.298*sin(i*pi/4),0) for i in range(8)])
