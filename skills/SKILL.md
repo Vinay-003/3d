@@ -1,0 +1,15 @@
+---
+name: video-studio
+description: Route video briefs to local Atlas rigs, story, explainer, cartoon, graphics or editing workflows. Use for this repository's videos.
+---
+
+Read ../AGENTS.md first. Paths below start in skills/. Run ./run list for exact paths. Read only the selected guide or reference. Use upstream documents as references. Skip global installation and external services unless explicitly requested. Preserve original designs and the project's Colab rendering rules.
+
+- Block stories → STORY.md and avatar.mjs. Use the Roblox Studio path only when native capture is needed.
+- Fights → ../roblox/rules/FIGHTS.md and ../roblox/lab/overtime/SHOTS.md.
+- Code explainers → vendor/antigravity-animation-skills/skills/zach-d-films/SKILL.md. The zach-3d-films name is an alias.
+- Illustrated 3D → vendor/antigravity-animated-shorts/SKILL.md and its templates/bridge.
+- Graphics or edits → select one pack folder by name using ./run list.
+- Hosted video only by request → vendor/zack-style-ai-video/SKILL.md. Rewrite placeholder beats and check costs first.
+
+Keep new work in separate project folders. Save cast IDs, shot frames, audio cues and review status there. See README.md for setup and test coverage.

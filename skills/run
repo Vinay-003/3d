@@ -1,0 +1,30 @@
+#!/usr/bin/env bash
+set -euo pipefail
+cd "$(dirname "$0")"
+kit=vendor/antigravity-animation-skills/kit
+bridge=vendor/antigravity-animated-shorts
+export REMOTION_TMP="${REMOTION_TMP:-$PWD/.runtime/tmp}"
+export TMPDIR="$REMOTION_TMP" TIKTOKEN_CACHE_DIR="$PWD/.runtime/tokens"
+mkdir -p "$REMOTION_TMP"
+py=.runtime/venv/bin/python
+case "${1:-check}" in
+ setup)
+  command -v node >/dev/null
+  if [[ ! -x $py ]] || ! "$py" -c 'import sys' 2>/dev/null; then python3 -m venv .runtime/venv; fi
+  "$py" -m pip install --disable-pip-version-check -q -r requirements.txt
+  for dir in "$kit" "$bridge" ../roblox/atlas; do
+   (cd "$dir"
+    if ! npm ls --depth=0 >/dev/null 2>&1; then npm ci --ignore-scripts --no-fund --no-audit; fi)
+  done
+  mkdir -p "$kit/vendor"
+  if [[ ! -s "$kit/vendor/gsap.min.js" ]]; then
+   curl -fsSL https://cdnjs.cloudflare.com/ajax/libs/gsap/3.12.5/gsap.min.js -o "$kit/vendor/gsap.min.js"
+  fi
+  "$py" check.py ;;
+ check) "$py" check.py ;;
+ list) find vendor -name node_modules -prune -o -name SKILL.md -print | sort ;;
+ preview) "$py" check.py && node preview.mjs ;;
+ tokens) "$py" tokens.py ;;
+ python) shift; exec "$py" "$@" ;;
+ *) echo 'Use setup, check, list, preview, tokens or python' >&2; exit 2;;
+esac

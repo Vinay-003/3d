@@ -3,3 +3,5 @@
 Use Colab for GPU rendering across this repository by default, including final renders and comparison runs. Read [Colab rendering](roblox/rules/COLAB.md) before starting. This project preference overrides older local rendering examples. Keep editing, lightweight pose checks, audio mixing and verification local. If Colab is unavailable, report the issue before starting a full render on the laptop.
 
 For fights, read [Fight animation and sound](roblox/rules/FIGHTS.md) before blocking. For reels, follow [reel direction](roblox/AGENTS.md). Follow explicit user instructions for each project.
+
+For video work, start with [the shared video skill](skills/SKILL.md). Use the existing checkout and load only the chosen format. Do not install global copies when changing agents.
